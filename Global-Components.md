@@ -1,5 +1,169 @@
 # Global Components
 
+## Background Options
+![](https://dl.dropbox.com/s/r47j1bo59doffe0/Screenshot%202018-04-24%2012.15.50.jpg?dl=0)
+A component to allow for the setting of a Background Image, Background Color, or Background Video.
+
+First, import the `InspectorControls` block from core Gutenberg.
+```
+const {
+	InspectorControls,
+} = wp.blocks;
+```
+
+This is added to a block by first importing the `BackgroundOptions` functions.
+``` import BackgroundOptions, { BackgroundOptionsAttributes, BackgroundOptionsClasses, BackgroundOptionsInlineStyles, BackgroundOptionsVideoOutput } from '../../components/background-options'; ```
+
+Next, the `attributes` for the Background Options need to be included in your Block. Below, we are using the Default Block as an example.
+```
+attributes: {
+    message: {
+        type: 'array',
+        source: 'children',
+        selector: '.content-block',
+    },
+    ...BackgroundOptionsAttributes,
+},
+```
+
+In the `edit` function of your block, include the `InspectorControls` panel and our imported `BackgroundOptions` component.
+```
+!! props.focus && (
+    <InspectorControls key="inspector">
+        { BackgroundOptions( props ) }
+    </InspectorControls>
+),
+```
+
+Finally, display the `BackgroundOptions` classes and inline styles as seen below. Again, this example utilizes the Default Block. This needs to be added in both the `edit` and `save` functions.
+```
+<section
+    key="editable-content-example-block-with-options"
+    className={ classnames(
+        props.className,
+        ...BackgroundOptionsClasses( props ),
+    ) }
+    style={ {
+        ...BackgroundOptionsInlineStyles( props ),
+    } }
+>
+
+    { BackgroundOptionsVideoOutput( props ) }
+```
+
+Now you are able to see the Background Options panel and add an image, video, or color as a background element.
+
+## Text Options
+![](https://dl.dropbox.com/s/nfj5xm3m3l7jltb/Screenshot%202018-04-24%2012.16.20.jpg?dl=0)
+A component to allow for the setting of a Text Color in a block.
+
+First, import the `InspectorControls` block from core Gutenberg.
+```
+const {
+	InspectorControls,
+} = wp.blocks;
+```
+
+This is added to a block by first importing the `TextOptions` functions.
+```import TextOptions, { TextOptionsAttributes, TextOptionsInlineStyles } from '../../components/text-options';```
+
+Next, the `attributes` for the Text Options need to be included in your Block. Below, we are using the Default Block as an example.
+```
+attributes: {
+    message: {
+        type: 'array',
+        source: 'children',
+        selector: '.content-block',
+    },
+    ...TextOptionsAttributes,
+},
+```
+
+In the `edit` function of your block, include the `InspectorControls` panel and our imported `TextOptions` component.
+```
+!! props.focus && (
+    <InspectorControls key="inspector">
+        { TextOptions( props ) }
+    </InspectorControls>
+),
+```
+
+Finally, display the `TextOptions` classes and inline styles as seen below. Again, this example utilizes the Default Block. This needs to be added in both the `edit` and `save` functions.
+```
+<section
+    key="editable-content-example-block-with-options"
+    className={ classnames(
+        props.className,
+    ) }
+    style={ {
+        ...TextOptionsInlineStyles( props ),
+    } }
+>
+```
+
+Because heading styles are overridden in the dashboard, we are also adding inline styles to the Block's `h2` only in the `edit` function.
+```
+<header className="content-block-header">
+    <h2
+        style={ {
+            color: props.attributes.textColor ? props.attributes.textColor : null,
+        } }
+    >
+        { __( 'WDS Default Block' ) }
+    </h2>
+</header>
+```
+
+Now you are able to see the Text Options panel and set text color.
+
+## Other Options
+![](https://dl.dropbox.com/s/kvo859yisi1myn6/Screenshot%202018-04-24%2012.20.11.jpg?dl=0)
+A component to allow for adding a CSS animation to your Block.
+
+First, import the `InspectorControls` block from core Gutenberg.
+```
+const {
+	InspectorControls,
+} = wp.blocks;
+```
+
+This is added to a block by first importing the `OtherOptions` functions.
+```import OtherOptions, { OtherOptionsAttributes, OtherOptionsClasses } from '../../components/other-options';```
+
+Next, the `attributes` for the Other Options need to be included in your Block. Below, we are using the Default Block as an example.
+```
+attributes: {
+    message: {
+        type: 'array',
+        source: 'children',
+        selector: '.content-block',
+    },
+    ...OtherOptionsAttributes,
+},
+```
+
+In the `edit` function of your block, include the `InspectorControls` panel and our imported `OtherOptions` component.
+```
+!! props.focus && (
+    <InspectorControls key="inspector">
+        { OtherOptions( props ) }
+    </InspectorControls>
+),
+```
+
+Finally, display the `OtherOptions` classes and inline styles as seen below. Again, this example utilizes the Default Block. This needs to be added in both the `edit` and `save` functions.
+```
+<section
+    key="editable-content-example-block-with-options"
+    className={ classnames(
+        props.className,
+        ...OtherOptionsClasses( props ),
+    ) }
+>
+```
+
+Now you are able to see the animation play when loading the page on the frontend. Animations do not trigger in the dashboard.
+
 ## Search
 A component that, currently, makes a search query from `from this.apiQueryURL = ( query ) => wpApiSettings.root + wp/v2/posts?search=${ query }&filter[posts_per_page]=-1;` using the REST API.
 
