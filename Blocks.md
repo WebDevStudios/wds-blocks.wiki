@@ -1,6 +1,7 @@
+# Blocks
 Below you will find a list of the default Blocks included with WDS Gutenberg. Here you will find details on editable fields, options, and general usage when adding Blocks to a page or post.
 
-# Blocks
+***
 
 ## Default Block
 ![](https://dl.dropbox.com/s/jybk7xrgu2zfxwq/Screenshot%202018-04-24%2011.54.23.jpg?dl=0)
