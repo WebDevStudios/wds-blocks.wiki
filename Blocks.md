@@ -14,3 +14,11 @@ Select multiple posts to display in a 3-column grid.
 - Text Color: Color selection. `Default: inherit`
 - Custom Class: custom class names
 - Animation: Animation selection which triggers `animate.css` on the front end
+
+## Recent Posts
+
+## Call To Action
+
+## Hero
+
+## Default Block
