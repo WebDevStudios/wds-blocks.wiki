@@ -2,6 +2,7 @@
 
 ## Background Options
 ![](https://dl.dropbox.com/s/r47j1bo59doffe0/Screenshot%202018-04-24%2012.15.50.jpg?dl=0)
+
 A component to allow for the setting of a Background Image, Background Color, or Background Video.
 
 First, import the `InspectorControls` block from core Gutenberg.
@@ -57,6 +58,7 @@ Now you are able to see the Background Options panel and add an image, video, or
 
 ## Text Options
 ![](https://dl.dropbox.com/s/nfj5xm3m3l7jltb/Screenshot%202018-04-24%2012.16.20.jpg?dl=0)
+
 A component to allow for the setting of a Text Color in a block.
 
 First, import the `InspectorControls` block from core Gutenberg.
@@ -122,6 +124,7 @@ Now you are able to see the Text Options panel and set text color.
 
 ## Other Options
 ![](https://dl.dropbox.com/s/kvo859yisi1myn6/Screenshot%202018-04-24%2012.20.11.jpg?dl=0)
+
 A component to allow for adding a CSS animation to your Block.
 
 First, import the `InspectorControls` block from core Gutenberg.
