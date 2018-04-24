@@ -25,6 +25,7 @@ Display a full-width Hero with:
 - Stylized Button Link (using a custom URL or by searching for a post by title)
 
 ### Options
+- Text Alignment: Align each column independently Left, Right, or Center
 - Background: Image, Video, Color. `Default: none`
 - Text Color: Color selection. `Default: inherit`
 - Custom Class: custom class names
@@ -40,6 +41,31 @@ Display a Call To Action to entice users with:
 - Stylized Button Link (using a custom URL or by searching for a post by title)
 
 ### Options
+- Background: Image, Video, Color. `Default: none`
+- Text Color: Color selection. `Default: inherit`
+- Custom Class: custom class names
+- Animation: Animation selection which triggers `animate.css` on the front end
+
+## Two-Column Block
+
+Text/Text:
+![](https://dl.dropbox.com/s/4dakfcpwe4yn5hd/Screenshot%202018-04-24%2012.01.45.jpg?dl=0)
+![](https://dl.dropbox.com/s/8h1jj3nx8x80p6m/Screenshot%202018-04-24%2012.01.58.jpg?dl=0)
+
+Text/Image:
+![](https://dl.dropbox.com/s/aynjyiqaj8bdyxr/Screenshot%202018-04-24%2012.03.14.jpg?dl=0)
+![](https://dl.dropbox.com/s/hdrssd3qhdmthq3/Screenshot%202018-04-24%2012.03.26.jpg?dl=0)
+
+The Two-Column block allows for several variations to output content. Content can either be displayed as:
+- Text/Text
+- Text/Image
+- Image/Text
+
+## Options
+- Layout: Text/Text, Text/Image, Image/Text
+- Column Order: Toggle to switch Column Order when using Text/Text Layout
+- Text Alignment: Align each column independently Left, Right, or Center
+- Text Formatting: Format each column independently with Bold, Italic, or Strikethrough
 - Background: Image, Video, Color. `Default: none`
 - Text Color: Color selection. `Default: inherit`
 - Custom Class: custom class names
