@@ -1,4 +1,7 @@
 # Global Components
+Below you will find a list of the custom Components included with WDS Gutenberg. Here you will find details on how these Components are built, what they do, and how to add them to your [[Blocks]].
+
+***
 
 ## Background Options
 ![](https://dl.dropbox.com/s/r47j1bo59doffe0/Screenshot%202018-04-24%2012.15.50.jpg?dl=0)
