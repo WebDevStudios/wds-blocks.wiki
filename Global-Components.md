@@ -219,3 +219,43 @@ import Loader from '../../components/loader';
 // or
 <Loader />
 ```
+
+## Block Title
+A component that outputs a simple Block Title field.
+
+This will allow us to use a simple input for the Block Title itself as well as call a component for Block Title output which guarantees the same markup being used for Block Titles whenever and wherever this component is used.
+
+### Usage
+Import the `BlockTitle` functions.
+```
+import BlockTitle, { BlockTitleAttributes, BlockTitleOutput } from '../../components/block-title';
+```
+
+Add `BlockTitleAttributes` to our block. Below we are using the Hero as an example.
+```
+attributes: {
+    message: {
+        type: 'array',
+        source: 'children',
+        selector: '.content-block',
+    },
+    alignment: {
+        type: 'string',
+    },
+    ...BlockTitleAttributes,
+},
+```
+
+Display the `BlockTitle` input in the `edit` function.
+```
+<BlockTitle
+    { ...props }
+/>
+```
+
+Display the output of the Block Title in the `save` function.
+```
+<BlockTitleOutput
+    { ...props }
+/>
+```
