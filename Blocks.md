@@ -2,6 +2,7 @@
 
 ## Default Block
 ![](https://dl.dropbox.com/s/jybk7xrgu2zfxwq/Screenshot%202018-04-24%2011.54.23.jpg?dl=0)
+![](https://dl.dropbox.com/s/8y8szng0jb7o1eq/Screenshot%202018-04-24%2011.59.52.jpg?dl=0)
 
 A simple Default Block to get your started on your journey. This block contains one editable field:
 - Content
@@ -16,6 +17,7 @@ The block is meant to be simple and easy to use and understand, as it is the bas
 
 ## Hero
 ![](https://dl.dropbox.com/s/qcco9dluwhkh7vz/Screenshot%202018-04-24%2011.53.30.jpg?dl=0)
+![](https://dl.dropbox.com/s/waaq90upggvq7jt/Screenshot%202018-04-24%2011.59.39.jpg?dl=0)
 
 Display a full-width Hero with:
 - Block Title
@@ -30,6 +32,7 @@ Display a full-width Hero with:
 
 ## Call To Action
 ![](https://dl.dropbox.com/s/574m0trjzlhnwl7/Screenshot%202018-04-24%2011.50.37.jpg?dl=0)
+![](https://dl.dropbox.com/s/e9tm0ngjazfivcr/Screenshot%202018-04-24%2011.58.52.jpg?dl=0)
 
 Display a Call To Action to entice users with:
 - Block Title
@@ -61,6 +64,7 @@ Select multiple posts to display in a 3-column grid.
 
 ## Github Gist
 ![](https://dl.dropbox.com/s/n010388lwb83phs/Screenshot%202018-04-24%2011.55.40.jpg?dl=0)
+![](https://dl.dropbox.com/s/8rtp7f4qs5568kj/Screenshot%202018-04-24%2012.00.12.jpg?dl=0)
 
 Display a Gist inline in your post or page. This block takes a single value:
 - Gist URL
