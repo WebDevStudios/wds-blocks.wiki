@@ -12,7 +12,9 @@ const {
 ```
 
 This is added to a block by first importing the `BackgroundOptions` functions.
-``` import BackgroundOptions, { BackgroundOptionsAttributes, BackgroundOptionsClasses, BackgroundOptionsInlineStyles, BackgroundOptionsVideoOutput } from '../../components/background-options'; ```
+```
+import BackgroundOptions, { BackgroundOptionsAttributes, BackgroundOptionsClasses, BackgroundOptionsInlineStyles, BackgroundOptionsVideoOutput } from '../../components/background-options';
+```
 
 Next, the `attributes` for the Background Options need to be included in your Block. Below, we are using the Default Block as an example.
 ```
@@ -65,7 +67,9 @@ const {
 ```
 
 This is added to a block by first importing the `TextOptions` functions.
-```import TextOptions, { TextOptionsAttributes, TextOptionsInlineStyles } from '../../components/text-options';```
+```
+import TextOptions, { TextOptionsAttributes, TextOptionsInlineStyles } from '../../components/text-options';
+```
 
 Next, the `attributes` for the Text Options need to be included in your Block. Below, we are using the Default Block as an example.
 ```
@@ -128,7 +132,9 @@ const {
 ```
 
 This is added to a block by first importing the `OtherOptions` functions.
-```import OtherOptions, { OtherOptionsAttributes, OtherOptionsClasses } from '../../components/other-options';```
+```
+import OtherOptions, { OtherOptionsAttributes, OtherOptionsClasses } from '../../components/other-options';
+```
 
 Next, the `attributes` for the Other Options need to be included in your Block. Below, we are using the Default Block as an example.
 ```
