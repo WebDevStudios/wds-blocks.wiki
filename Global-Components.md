@@ -8,6 +8,8 @@ Below you will find a list of the custom Components included with WDS Gutenberg.
 
 A component to allow for the setting of a Background Image, Background Color, or Background Video.
 
+### Usage
+
 First, import the `InspectorControls` block from core Gutenberg.
 ```
 const {
@@ -63,6 +65,8 @@ Now you are able to see the Background Options panel and add an image, video, or
 ![](https://dl.dropbox.com/s/nfj5xm3m3l7jltb/Screenshot%202018-04-24%2012.16.20.jpg?dl=0)
 
 A component to allow for the setting of a Text Color in a block.
+
+### Usage
 
 First, import the `InspectorControls` block from core Gutenberg.
 ```
@@ -130,6 +134,8 @@ Now you are able to see the Text Options panel and set text color.
 
 A component to allow for adding a CSS animation to your Block.
 
+### Usage
+
 First, import the `InspectorControls` block from core Gutenberg.
 ```
 const {
@@ -181,7 +187,7 @@ A component that, currently, makes a search query from `from this.apiQueryURL = 
 
 The `onQueryChange` prop is a callback function that can be used to set our state or attributes with data passed up from our Search component. Returns an array of post objects.
 
-Usage
+### Usage
 ``` javascript
 import Search from '../../components/search';
 
@@ -205,7 +211,7 @@ A component than outputs a loader image container. Nothing fancy.
 
 The default class name is wp-block-loader, the default spinner is /wp-includes/images/spinner-2x.gif, and the height and width both default to 25.
 
-Usage
+### Usage
 ``` javascript
 import Loader from '../../components/loader';
 
