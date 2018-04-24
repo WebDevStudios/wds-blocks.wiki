@@ -2,7 +2,10 @@
 [[Home]]
 
 [Readme](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md)
-_(Contains information pertaining to Onboarding, Requirements, npm usage, and additional Development notes)_
+* [Requirements](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#prerequisites)
+* [Onboarding](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#project-onboarding)
+* [npm Usage](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#npm-commands)
+* [Development Notes](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#wds-gutenberg-plugin-development)
 
 # Developing and Using Blocks
 [[Blocks]]
