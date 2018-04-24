@@ -4,8 +4,8 @@
 [Readme](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md)
 * [Requirements](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#prerequisites)
 * [Onboarding](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#project-onboarding)
-* [npm Usage](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#npm-commands)
 * [Development Notes](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#wds-gutenberg-plugin-development)
+* [npm Usage](https://github.com/WebDevStudios/wds-gutenberg/blob/master/README.md#npm-commands)
 
 # Developing and Using Blocks
 [[Blocks]]
