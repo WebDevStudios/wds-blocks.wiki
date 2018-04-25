@@ -11,19 +11,19 @@ A component to allow for the setting of a Background Image, Background Color, or
 ### Usage
 
 First, import the `InspectorControls` block from core Gutenberg.
-```
+``` javascript
 const {
 	InspectorControls,
 } = wp.blocks;
 ```
 
 This is added to a block by first importing the `BackgroundOptions` functions.
-```
+``` javascript
 import BackgroundOptions, { BackgroundOptionsAttributes, BackgroundOptionsClasses, BackgroundOptionsInlineStyles, BackgroundOptionsVideoOutput } from '../../components/background-options';
 ```
 
 Next, the `attributes` for the Background Options need to be included in your Block. Below, we are using the Default Block as an example.
-```
+``` javascript
 attributes: {
     message: {
         type: 'array',
@@ -35,7 +35,7 @@ attributes: {
 ```
 
 In the `edit` function of your block, include the `InspectorControls` panel and our imported `BackgroundOptions` component.
-```
+``` javascript
 !! props.focus && (
     <InspectorControls key="inspector">
         { BackgroundOptions( props ) }
@@ -44,7 +44,7 @@ In the `edit` function of your block, include the `InspectorControls` panel and 
 ```
 
 Finally, display the `BackgroundOptions` classes and inline styles as seen below. Again, this example utilizes the Default Block. This needs to be added in both the `edit` and `save` functions.
-```
+``` javascript
 <section
     key="editable-content-example-block-with-options"
     className={ classnames(
@@ -69,19 +69,19 @@ A component to allow for the setting of a Text Color in a block.
 ### Usage
 
 First, import the `InspectorControls` block from core Gutenberg.
-```
+``` javascript
 const {
 	InspectorControls,
 } = wp.blocks;
 ```
 
 This is added to a block by first importing the `TextOptions` functions.
-```
+``` javascript
 import TextOptions, { TextOptionsAttributes, TextOptionsInlineStyles } from '../../components/text-options';
 ```
 
 Next, the `attributes` for the Text Options need to be included in your Block. Below, we are using the Default Block as an example.
-```
+``` javascript
 attributes: {
     message: {
         type: 'array',
@@ -93,7 +93,7 @@ attributes: {
 ```
 
 In the `edit` function of your block, include the `InspectorControls` panel and our imported `TextOptions` component.
-```
+``` javascript
 !! props.focus && (
     <InspectorControls key="inspector">
         { TextOptions( props ) }
@@ -102,7 +102,7 @@ In the `edit` function of your block, include the `InspectorControls` panel and 
 ```
 
 Finally, display the `TextOptions` classes and inline styles as seen below. Again, this example utilizes the Default Block. This needs to be added in both the `edit` and `save` functions.
-```
+``` javascript
 <section
     key="editable-content-example-block-with-options"
     className={ classnames(
@@ -115,7 +115,7 @@ Finally, display the `TextOptions` classes and inline styles as seen below. Agai
 ```
 
 Because heading styles are overridden in the dashboard, we are also adding inline styles to the Block's `h2` only in the `edit` function.
-```
+``` javascript
 <header className="content-block-header">
     <h2
         style={ {
@@ -137,19 +137,19 @@ A component to allow for adding a CSS animation to your Block.
 ### Usage
 
 First, import the `InspectorControls` block from core Gutenberg.
-```
+``` javascript
 const {
 	InspectorControls,
 } = wp.blocks;
 ```
 
 This is added to a block by first importing the `OtherOptions` functions.
-```
+``` javascript
 import OtherOptions, { OtherOptionsAttributes, OtherOptionsClasses } from '../../components/other-options';
 ```
 
 Next, the `attributes` for the Other Options need to be included in your Block. Below, we are using the Default Block as an example.
-```
+``` javascript
 attributes: {
     message: {
         type: 'array',
@@ -161,7 +161,7 @@ attributes: {
 ```
 
 In the `edit` function of your block, include the `InspectorControls` panel and our imported `OtherOptions` component.
-```
+``` javascript
 !! props.focus && (
     <InspectorControls key="inspector">
         { OtherOptions( props ) }
@@ -170,7 +170,7 @@ In the `edit` function of your block, include the `InspectorControls` panel and 
 ```
 
 Finally, display the `OtherOptions` classes and inline styles as seen below. Again, this example utilizes the Default Block. This needs to be added in both the `edit` and `save` functions.
-```
+``` javascript
 <section
     key="editable-content-example-block-with-options"
     className={ classnames(
@@ -227,12 +227,12 @@ This will allow us to use a simple input for the Block Title itself as well as c
 
 ### Usage
 Import the `BlockTitle` functions.
-```
+``` javascript
 import BlockTitle, { BlockTitleAttributes, BlockTitleOutput } from '../../components/block-title';
 ```
 
 Add `BlockTitleAttributes` to our block. Below we are using the Hero as an example.
-```
+``` javascript
 attributes: {
     message: {
         type: 'array',
@@ -247,14 +247,14 @@ attributes: {
 ```
 
 Display the `BlockTitle` input in the `edit` function.
-```
+``` javascript
 <BlockTitle
     { ...props }
 />
 ```
 
 Display the output of the Block Title in the `save` function.
-```
+``` javascript
 <BlockTitleOutput
     { ...props }
 />
@@ -265,12 +265,12 @@ A component that outputs a set of fields to add Button Text and search for a pos
 
 ### Usage
 Import the `ButtonLink` functions.
-```
+``` javascript
 import ButtonLink, { ButtonLinkAttributes, ButtonLinkOutput } from '../../components/button-link';
 ```
 
 Add `ButtonLinkAttributes` to our block. Below we are using the Call To Action as an example.
-```
+``` javascript
 attributes: {
     message: {
         type: 'array',
@@ -282,7 +282,7 @@ attributes: {
 ```
 
 Display the `ButtonLink` input fields in the `edit` function. Here, you can customize the placeholder text as seen below.
-```
+``` javascript
 <ButtonLink
     placeholder={ __( 'Add Button Text Here' ) }
     { ...props }
@@ -290,7 +290,7 @@ Display the `ButtonLink` input fields in the `edit` function. Here, you can cust
 ```
 
 Display the output of the Button Link in the `save` function.
-```
+``` javascript
 <ButtonLinkOutput
     { ...props }
 />
