@@ -23,3 +23,9 @@
 
 # Developing and Using Components
 [[Global Components]]
+* [Background Options](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#background-options)
+* [Text Options](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#text-options)
+* [Other Options](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#other-options)
+* [Search](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#search)
+* [Loading](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#loading)
+* [Button Link](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#button-link)
