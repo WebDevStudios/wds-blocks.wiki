@@ -90,6 +90,21 @@ Select multiple posts to display in a 3-column grid.
 - Animation: Animation selection which triggers `animate.css` on the front end
 
 ## Recent Posts
+![](https://d.pr/i/xnsb7K+)
+
+This component builds off the the default Latest Posts component built into Gutenberg core, but with a few enhancements. This block features a very basic `<MultiSelect />` component that allows posts to be filtered by `tags` or `categories`.
+
+### Options
+- Order by: Newest to Oldest, Oldest to Newest, A -> Z, Z -> A. `Default: Newest to Oldest`
+- Select tags: Filter posts by specific tags
+- Select Categories: Filter posts by specific categories
+- Number of items: Limit the number of posts to show. `Default: 5`
+- Display post date: Show/Hide toggle for the post date. `Default: hide`
+- Columns: Set how many columns per row to show. `Default: 3`
+- Background: Image, Video, Color. `Default: none`
+- Text Color: Color selection. `Default: inherit`
+- Custom Class: custom class names
+- Animation: Animation selection which triggers `animate.css` on the front end
 
 ## Github Gist
 ![](https://dl.dropbox.com/s/n010388lwb83phs/Screenshot%202018-04-24%2011.55.40.jpg?dl=0)
