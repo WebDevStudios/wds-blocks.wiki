@@ -77,11 +77,14 @@ The Two-Column block allows for several variations to output content. Content ca
 ## Related Posts
 ![screenshot 2018-04-17 10 30 35](https://user-images.githubusercontent.com/5230729/38883555-804ae5da-422a-11e8-9b2b-8d015fbc4011.jpg)
 
-Select multiple posts to display in a 3-column grid.
+Select multiple posts to display in a 3-column grid. Ability to remove and add from both left and right columns. 
 
 - Features multi-select
 - Post searching
 - Block Title
+- Paginated results in left-column on scroll. 10 posts at a time.
+
+![kapture 2018-04-25 at 14 29 37](https://user-images.githubusercontent.com/5230729/39271061-20a0ebea-4895-11e8-8e15-0c9a9b1a0404.gif)
 
 ### Options
 - Background: Image, Video, Color. `Default: none`
