@@ -28,4 +28,5 @@
 * [Other Options](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#other-options)
 * [Search](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#search)
 * [Loading](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#loading)
+* [Block Title](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#block-title)
 * [Button Link](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#button-link)
