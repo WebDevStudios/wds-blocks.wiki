@@ -295,3 +295,7 @@ Display the output of the Button Link in the `save` function.
     { ...props }
 />
 ```
+
+## MultiSelect
+
+### Usage
