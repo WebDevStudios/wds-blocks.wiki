@@ -259,3 +259,39 @@ Display the output of the Block Title in the `save` function.
     { ...props }
 />
 ```
+
+## Button Link
+A component that outputs a set of fields to add Button Text and search for a post, by title, or enter a URL for a Button Link. This will output a link stylized to look like a button.
+
+### Usage
+Import the `ButtonLink` functions.
+```
+import ButtonLink, { ButtonLinkAttributes, ButtonLinkOutput } from '../../components/button-link';
+```
+
+Add `ButtonLinkAttributes` to our block. Below we are using the Call To Action as an example.
+```
+attributes: {
+    message: {
+        type: 'array',
+        source: 'children',
+        selector: '.content-block',
+    },
+    ...ButtonLinkAttributes,
+},
+```
+
+Display the `ButtonLink` input fields in the `edit` function. Here, you can customize the placeholder text as seen below.
+```
+<ButtonLink
+    placeholder={ __( 'Add Button Text Here' ) }
+    { ...props }
+/>
+```
+
+Display the output of the Button Link in the `save` function.
+```
+<ButtonLinkOutput
+    { ...props }
+/>
+```
