@@ -21,12 +21,11 @@ WDS Blocks also come with a robust set of options: background image, video, and 
 
 You must have the [WordPress Gutenberg](https://wordpress.org/plugins/gutenberg/) plugin installed and activated.
 
-- [Clone](https://github.com/WebDevStudios/wds-gutenberg.git) or download a .zip this repo
+- [Clone](https://github.com/WebDevStudios/wds-gutenberg.git) or [download a .zip](https://github.com/WebDevStudios/WDS-Blocks/releases)
+- Rename `WDS-Blocks-x.x.` to `wds-blocks`
 - Place into `/plugins/`
 - Activate this plugin
 
 Head on over to a post or page and start inserting WDS Blocks!
 
-![screenshot](https://dl.dropbox.com/s/twp4cmpz6oyj193/Screenshot%202018-04-26%2011.50.12.png?dl=0)
-
-
+![screenshot](https://camo.githubusercontent.com/bc45d3e0e2f808e6f40cf2c2f387244f8bdf9cbd/68747470733a2f2f646c2e64726f70626f782e636f6d2f732f77653570686b64316d70736e6e6d732f53637265656e73686f74253230323031382d30342d323725323031322e34352e32372e706e673f646c3d30)
