@@ -299,3 +299,25 @@ Display the output of the Button Link in the `save` function.
 ## MultiSelect
 
 ### Usage
+
+## Search Edit Component
+A component to display a list of content (posts, pages, users, custom post type) which can be added or removed to display the content in a grid.
+
+### Usage
+Import the `SearchEditComponent` functionality:
+```
+import SearchEditComponent from '../../components/search-edit-component';
+```
+
+In the block attributes, set the `queryFor` value to the type of content you would like to display - for example, "posts" or "users".
+```
+queryFor: {
+    type: 'string',
+    default: 'users',
+},
+```
+
+Display the component by adding it as the output for the `edit` function of your block.
+```
+edit: SearchEditComponent
+```
