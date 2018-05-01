@@ -120,7 +120,7 @@ Display a Gist inline in your post or page. This block takes a single value:
 - Custom Class: custom class names
 
 ## Users Grid
-![](https://dl.dropbox.com/s/s7lex9stq4mk0k8/Screenshot%202018-05-01%2010.27.27.jpg?dl=0)
+![](https://dl.dropbox.com/s/4etkpfb9kmrexsm/Screenshot%202018-05-01%2013.06.30.jpg?dl=0)
 
 Display a grid of registered Users. _Note: Due to current WP-API restrictions, only Users with published posts are available to be added._
 
