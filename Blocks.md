@@ -95,7 +95,7 @@ Select multiple posts to display in a 3-column grid. Ability to remove and add f
 ## Recent Posts
 ![](https://d.pr/i/xnsb7K+)
 
-This component builds off the the default Latest Posts component built into Gutenberg core, but with a few enhancements. This block features a very basic `<MultiSelect />` component that allows posts to be filtered by `tags` or `categories`.
+This block builds off the the default Latest Posts component built into Gutenberg core, but with a few enhancements. This block features a very basic `<MultiSelect />` component that allows posts to be filtered by `tags` or `categories`.
 
 ### Options
 - Order by: Newest to Oldest, Oldest to Newest, A -> Z, Z -> A. `Default: Newest to Oldest`
@@ -118,3 +118,18 @@ Display a Gist inline in your post or page. This block takes a single value:
 
 ### Options
 - Custom Class: custom class names
+
+## Users Grid
+![](https://dl.dropbox.com/s/s7lex9stq4mk0k8/Screenshot%202018-05-01%2010.27.27.jpg?dl=0)
+
+Display a grid of registered Users. _Note: Due to current WP-API restrictions, only Users with published posts are available to be added._
+
+This block displays:
+- Block Title
+- Selected Users
+
+### Options
+- Background: Image, Video, Color. `Default: none`
+- Text Color: Color selection. `Default: inherit`
+- Custom Class: custom class names
+- Animation: Animation selection which triggers `animate.css` on the front end
