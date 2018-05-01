@@ -16,6 +16,7 @@
 * [Related Posts](https://github.com/WebDevStudios/wds-gutenberg/wiki/Blocks#related-posts)
 * [Recent Posts](https://github.com/WebDevStudios/wds-gutenberg/wiki/Blocks#recent-posts)
 * [Github Gist](https://github.com/WebDevStudios/wds-gutenberg/wiki/Blocks#github-gist)
+* [Users Grid](https://github.com/WebDevStudios/WDS-Blocks/wiki/Blocks#users-grid)
 
 [[Creating A Block]]
 
