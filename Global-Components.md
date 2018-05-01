@@ -1,5 +1,5 @@
 # Global Components
-Below you will find a list of the custom Components included with WDS Gutenberg. Here you will find details on how these Components are built, what they do, and how to add them to your [[Blocks]].
+Below you will find a list of the custom Components included with WDS Blocks. Here you will find details on how these Components are built, what they do, and how to add them to your [[Blocks]].
 
 ***
 
