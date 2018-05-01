@@ -32,3 +32,4 @@
 * [Block Title](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#block-title)
 * [Button Link](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#button-link)
 * [MultiSelect](https://github.com/WebDevStudios/wds-gutenberg/wiki/Global-Components#multiselect)
+* [Search Edit Component](https://github.com/WebDevStudios/WDS-Blocks/wiki/Global-Components#search-edit-component)
